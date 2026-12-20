@@ -49,6 +49,18 @@ hr {
   pointer-events: auto;
   transform: translateY(0);
 }
+.en {
+  position: fixed;
+  top: 30px;
+  right: 50px;
+  z-index: 1000;
+  width: 52px;
+  height: 42px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  cursor: pointer;
+}	
 </style>
 <body> 
 <!-- Header -->
@@ -421,6 +433,7 @@ in the simplest way</i>
     </p>
 	<button id="scrollTopBtn2" class="scroll-top-btn" title="Вгору"><i class='fas'>&#xf077;</i></button>
 </footer>
+<a href="index.html" title="UA" class="w3-hover-none w3-hover-text-blue w3-bar-item en">UA</a> 	
 <script>
 const mobileMenu = document.getElementById("navDemo");
 function myFunction() {
