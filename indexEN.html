@@ -50,6 +50,38 @@ hr {
   pointer-events: auto;
   transform: translateY(0);
 }
+#navb {
+  position: fixed; 
+  top: 30px;        
+  left: 30px;         
+  width: 50px; 
+  height: 50px;    
+  z-index: 1000;
+  border-radius: 50%;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  outline: none;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+#navb:hover {
+  background-color: #0056b3;
+}
+/* Класс, который добавляет JavaScript для показа кнопки */
+#navb.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
 .en {
   position: fixed;
   top: 30px;
@@ -68,6 +100,7 @@ cursor:zoom-out
 }	
 </style>
 <body> 
+<a href="https://nazar63844.github.io/about/" id="navb" class="w3-greyscale" title="На головну">🏠</a>	
 <!-- Header -->
 <header class="w3-container w3-light-grey w3-center" style="padding:50px 0px">              
 <h1>&nbsp;Valentyna Nazarenko&nbsp;</h1>   
@@ -460,4 +493,21 @@ scrollTopBtn2.addEventListener('click', () => {
   });
 });
 </script>
+<script>
+const navb1 = document.getElementById('navb');
+window.addEventListener('scroll', () => {
+  // Показываем кнопку, если прокрутка больше 300px
+  if (window.scrollY > 50) {
+    navb1.classList.add('show');
+  } else {
+    navb1.classList.remove('show');
+  }
+});
+navb1.addEventListener('click', () => {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+});
+</script> 	 
 </body></html>
